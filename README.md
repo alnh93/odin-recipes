@@ -14,7 +14,8 @@ This is a project from The Odin Project - HTML Foundations course. It's a little
 - just getting more comfortable writing html without css/js yet
 ## What I learned
  
-(filling this in as I go / once I'm done)
+- how to structure a full html doc properly (head vs body, meta tags, title)
+- basic git workflow - add, commit, push
  
 ## To view it
  
