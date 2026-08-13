@@ -18,5 +18,5 @@ This is a project from The Odin Project - HTML Foundations course. It's a little
  
 ## To view it
  
-Just open `index.html` in your browser and click around.
+ just open `index.html` in your browser and click around.
  
